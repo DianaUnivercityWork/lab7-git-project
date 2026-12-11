@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Список задач</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Список задач</h1>
+    <form id="task-form">
+      <label for="task-input">Новая задача</label>
+      <div class="row">
+        <input id="task-input" required placeholder="Например, подготовить отчёт">
+        <button type="submit">Добавить</button>
+      </div>
+    </form>
+    <ul id="task-list" aria-live="polite"></ul>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
